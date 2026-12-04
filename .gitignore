@@ -3,3 +3,4 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 problems/Data-Cleaning-and-EDA/*.xlsx
+problems/Data-Cleaning-and-EDA/*.docx
